@@ -14,7 +14,7 @@
    git add .
    git commit -m "init"
    git remote add origin https://github.com/你的用户名/rotation-monitor.git
-   git push -u origin main
+   git push -u origin dev
    ```
 
 3. **在 Render 部署**  

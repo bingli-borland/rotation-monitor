@@ -60,7 +60,7 @@ jobs:
             echo "no change, skip commit"
           else
             git commit -m "chore: 每日更新监控页面 (auto-commit for EdgeOne Pages)"
-            git push origin main
+            git push origin dev
           fi
 
       - name: 上传 Pages 制品
